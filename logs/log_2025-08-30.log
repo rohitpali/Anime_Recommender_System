@@ -1,0 +1,22 @@
+2025-08-30 10:37:29,800 - INFO - Intializing Recommdation Pipeline
+2025-08-30 10:38:49,612 - INFO - Use pytorch device_name: cpu
+2025-08-30 10:38:49,612 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-30 10:38:58,156 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-30 10:39:03,394 - INFO - Pipleine intialized sucesfully...
+2025-08-30 11:07:20,971 - INFO - Recived a query i want to watch anime like haikyuu
+2025-08-30 11:07:23,493 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 11:07:23,550 - INFO - Recommendation generated sucesfulyy...
+2025-08-30 11:14:14,236 - INFO - Recived a query i want to watch anime like haikyuu
+2025-08-30 11:14:15,186 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 11:14:15,188 - INFO - Recommendation generated sucesfulyy...
+2025-08-30 11:26:54,330 - INFO - Recived a query i want to watch anime like haikyuu
+2025-08-30 11:26:55,302 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 11:26:55,306 - INFO - Recommendation generated sucesfulyy...
+2025-08-30 11:37:05,854 - INFO - Intializing Recommdation Pipeline
+2025-08-30 11:38:30,152 - INFO - Use pytorch device_name: cpu
+2025-08-30 11:38:30,152 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-30 11:38:39,483 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-30 11:38:42,733 - INFO - Pipleine intialized sucesfully...
+2025-08-30 11:39:50,265 - INFO - Recived a query i want to watch anime like haikyuu
+2025-08-30 11:39:52,630 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 11:39:52,655 - INFO - Recommendation generated sucesfulyy...

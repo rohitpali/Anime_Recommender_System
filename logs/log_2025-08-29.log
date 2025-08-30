@@ -1,0 +1,152 @@
+2025-08-29 09:53:43,787 - INFO - Starting to build pipeline...
+2025-08-29 09:53:43,935 - INFO - Data  loaded and processed...
+2025-08-29 09:55:07,920 - INFO - Use pytorch device_name: cpu
+2025-08-29 09:55:07,921 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-29 09:55:12,312 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-08-29 09:55:31,556 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-29 09:55:41,857 - INFO - Vector store Built sucesfully....
+2025-08-29 09:55:41,858 - INFO - Pipelien built sucesfuly....
+2025-08-29 10:49:33,805 - INFO - Intializing Recommdation Pipeline
+2025-08-29 10:49:37,927 - INFO - Use pytorch device_name: cpu
+2025-08-29 10:49:37,927 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-29 10:49:43,643 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-29 10:49:43,837 - ERROR - Failed to intialize pipeline The api_key client option must be set either by passing api_key to the client or by setting the GROQ_API_KEY environment variable
+2025-08-29 10:52:26,091 - INFO - Intializing Recommdation Pipeline
+2025-08-29 10:53:20,903 - INFO - Use pytorch device_name: cpu
+2025-08-29 10:53:20,904 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-29 10:53:28,559 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-29 10:53:29,635 - ERROR - Failed to intialize pipeline The api_key client option must be set either by passing api_key to the client or by setting the GROQ_API_KEY environment variable
+2025-08-29 10:57:18,362 - INFO - Intializing Recommdation Pipeline
+2025-08-29 10:57:24,082 - INFO - Use pytorch device_name: cpu
+2025-08-29 10:57:24,082 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-29 10:57:30,546 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-29 10:57:31,438 - INFO - Pipleine intialized sucesfully...
+2025-08-29 10:57:42,635 - INFO - Recived a query  light hearted anime with school settings
+2025-08-29 10:57:45,358 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 10:57:45,371 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 10:58:07,800 - INFO - Recived a query i want to watch anime like slam dunk
+2025-08-29 10:58:09,318 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 10:58:09,319 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 10:58:25,098 - INFO - Recived a query i want to watch anime like haikyuu
+2025-08-29 10:58:26,211 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 10:58:26,212 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 11:28:32,672 - INFO - Intializing Recommdation Pipeline
+2025-08-29 11:28:37,235 - INFO - Use pytorch device_name: cpu
+2025-08-29 11:28:37,235 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-29 11:28:43,602 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-29 11:28:45,387 - INFO - Pipleine intialized sucesfully...
+2025-08-29 11:29:06,076 - INFO - Recived a query I want to watch anime like dbz
+2025-08-29 11:29:08,499 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 11:29:08,511 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 11:31:12,795 - INFO - Intializing Recommdation Pipeline
+2025-08-29 11:31:12,796 - INFO - Use pytorch device_name: cpu
+2025-08-29 11:31:12,796 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-29 11:31:19,471 - INFO - Pipleine intialized sucesfully...
+2025-08-29 11:31:38,930 - INFO - Recived a query i want to watch anime like dbz
+2025-08-29 11:31:40,660 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 11:31:40,661 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 11:37:46,821 - INFO - Recived a query I want to watch anime like dbz
+2025-08-29 11:37:47,970 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 11:37:47,972 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 11:38:42,513 - INFO - Recived a query I want to watch anime like dbz
+2025-08-29 11:38:43,268 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 11:38:43,269 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 11:39:41,434 - INFO - Recived a query I want to watch anime like dbz
+2025-08-29 11:39:42,654 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 11:39:42,655 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 11:40:00,769 - INFO - Recived a query I want to watch anime like dbz
+2025-08-29 11:40:01,813 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 11:40:01,815 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 11:48:45,524 - INFO - Recived a query I want to watch anime like dbz
+2025-08-29 11:48:47,119 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 11:48:47,120 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 11:49:02,757 - INFO - Recived a query I want to watch anime like dbz
+2025-08-29 11:49:04,229 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 11:49:04,230 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 11:49:19,772 - INFO - Recived a query I want to watch anime like dbz
+2025-08-29 11:49:20,810 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 11:49:20,812 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 11:49:31,779 - INFO - Recived a query I want to watch anime like dbz
+2025-08-29 11:49:33,066 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 11:49:33,067 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 11:51:20,226 - INFO - Recived a query I want to watch anime like dbz
+2025-08-29 11:51:21,743 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 11:51:21,744 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 11:51:35,953 - INFO - Recived a query I want to watch anime like dbz
+2025-08-29 11:51:37,409 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 11:51:37,410 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 11:51:52,179 - INFO - Recived a query I want to watch anime like dbz
+2025-08-29 11:51:53,386 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 11:51:53,387 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 11:52:50,367 - INFO - Recived a query I want to watch anime like dbz
+2025-08-29 11:52:51,549 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 11:52:51,550 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 11:57:12,250 - INFO - Recived a query I want to watch anime like dbz
+2025-08-29 11:57:13,488 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 11:57:13,489 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 11:57:31,575 - INFO - Recived a query I want to watch anime like dbz
+2025-08-29 11:57:32,841 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 11:57:32,842 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 11:57:43,096 - INFO - Recived a query I want to watch anime like dbz
+2025-08-29 11:57:45,205 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 11:57:45,206 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 11:58:00,163 - INFO - Recived a query I want to watch anime like dbz
+2025-08-29 11:58:01,105 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 11:58:01,106 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 11:59:50,100 - INFO - Recived a query I want to watch anime like dbz
+2025-08-29 11:59:52,139 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 11:59:52,142 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 12:02:00,297 - INFO - Recived a query I want to watch anime like dbz
+2025-08-29 12:02:02,033 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 12:02:02,034 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 12:02:21,918 - INFO - Recived a query I want to watch anime like dbz
+2025-08-29 12:02:22,839 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 12:02:22,840 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 12:02:43,726 - INFO - Recived a query I want to watch anime like dbz
+2025-08-29 12:02:45,778 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 12:02:45,780 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 12:11:41,037 - INFO - Intializing Recommdation Pipeline
+2025-08-29 12:11:46,259 - INFO - Use pytorch device_name: cpu
+2025-08-29 12:11:46,259 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-29 12:11:50,668 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-29 12:11:51,507 - INFO - Pipleine intialized sucesfully...
+2025-08-29 12:12:06,912 - INFO - Recived a query So i want to watch anime like naruto 
+2025-08-29 12:12:08,980 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 12:12:09,003 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 12:12:33,834 - INFO - Recived a query So i want to watch anime like attack on titans
+2025-08-29 12:12:34,473 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 12:12:34,474 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 12:15:33,235 - INFO - Intializing Recommdation Pipeline
+2025-08-29 12:15:41,605 - INFO - Use pytorch device_name: cpu
+2025-08-29 12:15:41,605 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-29 12:15:47,195 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-29 12:15:49,161 - INFO - Pipleine intialized sucesfully...
+2025-08-29 12:16:07,903 - INFO - Recived a query i want to watch anime like naruto 
+2025-08-29 12:16:10,174 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 12:16:10,194 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 12:16:34,937 - INFO - Recived a query anime like haikyuu
+2025-08-29 12:16:36,825 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 12:16:36,827 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 15:48:26,378 - INFO - Intializing Recommdation Pipeline
+2025-08-29 15:49:40,734 - INFO - Use pytorch device_name: cpu
+2025-08-29 15:49:40,734 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-29 15:49:50,146 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-29 15:49:53,423 - INFO - Pipleine intialized sucesfully...
+2025-08-29 15:50:12,659 - INFO - Recived a query i want to watch anime like haikyuu
+2025-08-29 15:50:15,217 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 15:50:15,235 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 15:57:45,010 - INFO - Recived a query i want to watch anime like haikyuu
+2025-08-29 15:57:47,111 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 15:57:47,115 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 16:05:51,746 - INFO - Recived a query i want to watch anime like haikyuu
+2025-08-29 16:05:53,675 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 16:05:53,677 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 16:07:04,984 - INFO - Recived a query i want to watch anime like haikyuu
+2025-08-29 16:07:07,521 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 16:07:07,523 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 16:08:53,074 - INFO - Recived a query i want to watch anime like haikyuu
+2025-08-29 16:08:55,061 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 16:08:55,063 - INFO - Recommendation generated sucesfulyy...
+2025-08-29 16:10:58,536 - INFO - Recived a query i want to watch anime like haikyuu
+2025-08-29 16:11:00,655 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-29 16:11:00,659 - INFO - Recommendation generated sucesfulyy...
