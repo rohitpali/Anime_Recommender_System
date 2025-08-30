@@ -1,24 +1,26 @@
-# Ignore Python cache
+# Python cache
 __pycache__/
 *.pyc
 *.pyo
+*.pyd
 
-# Ignore environment files
-.env
-
-# Ignore virtual environment
+# Virtual environments
 venv/
-.env/
+.venv/
+ENV/
+env/
 
-# Ignore system files
-.DS_Store
-Thumbs.db
+# VSCode settings
+.vscode/
 
-# Ignore Streamlit cache
-.streamlit/
-
-#Ignore
+# Environment variables
 .env
+
+# Database or cache
+*.db
+*.sqlite3
+chroma_db/
+
+# Logs
+*.log
 logs/
-__pycache__/
-*.pyc
