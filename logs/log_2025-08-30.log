@@ -20,3 +20,29 @@
 2025-08-30 11:39:50,265 - INFO - Recived a query i want to watch anime like haikyuu
 2025-08-30 11:39:52,630 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
 2025-08-30 11:39:52,655 - INFO - Recommendation generated sucesfulyy...
+2025-08-30 12:09:10,168 - INFO - Intializing Recommdation Pipeline
+2025-08-30 12:09:15,902 - INFO - Use pytorch device_name: cpu
+2025-08-30 12:09:15,902 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-30 12:09:20,517 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-30 12:09:21,403 - INFO - Pipleine intialized sucesfully...
+2025-08-30 12:09:49,579 - INFO - Recived a query i want to watch anime like naruto 
+2025-08-30 12:09:51,265 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 12:09:51,274 - INFO - Recommendation generated sucesfulyy...
+2025-08-30 12:11:05,837 - INFO - Recived a query i want to watch anime like naruto 
+2025-08-30 12:11:06,709 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 12:11:06,711 - INFO - Recommendation generated sucesfulyy...
+2025-08-30 12:11:51,828 - INFO - Recived a query i want to watch anime like haikyuu
+2025-08-30 12:11:52,643 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 12:11:52,645 - INFO - Recommendation generated sucesfulyy...
+2025-08-30 12:13:34,664 - INFO - Recived a query i want to watch anime like haikyuu
+2025-08-30 12:13:35,476 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 12:13:35,478 - INFO - Recommendation generated sucesfulyy...
+2025-08-30 12:14:27,151 - INFO - Recived a query i want to watch anime like haikyuu
+2025-08-30 12:14:28,033 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 12:14:28,034 - INFO - Recommendation generated sucesfulyy...
+2025-08-30 12:15:04,572 - INFO - Recived a query i want to watch anime like haikyuu
+2025-08-30 12:15:05,331 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 12:15:05,332 - INFO - Recommendation generated sucesfulyy...
+2025-08-30 12:17:36,434 - INFO - Recived a query i want to watch anime like haikyuu
+2025-08-30 12:17:37,775 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 12:17:37,776 - INFO - Recommendation generated sucesfulyy...
