@@ -5,7 +5,6 @@ __pycache__/
 
 # Ignore environment files
 .env
-*.env
 
 # Ignore virtual environment
 venv/
@@ -17,3 +16,9 @@ Thumbs.db
 
 # Ignore Streamlit cache
 .streamlit/
+
+#Ignore
+.env
+logs/
+__pycache__/
+*.pyc
